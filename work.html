@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Notable Work at FixMyCareer — Ajaas Saheerali</title>
+<meta name="description" content="Highlights from Ajaas Saheerali's AI engineering work at FixMyCareer: LLM data pipelines, FIOX (an intelligent assistant powered by RAG) and a LangGraph news agent.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#F2F3EF;--ink:#14161A;--graphite:#5B616B;--rule:#D6D9D2;--pine:#1D5C55;--wash:#E6EAE4;--measure:680px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{font-family:"Schibsted Grotesk",system-ui,sans-serif;background:var(--paper);color:var(--ink);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:underline;text-decoration-color:var(--rule);text-underline-offset:3px;text-decoration-thickness:1px;transition:text-decoration-color .15s}
+a:hover{text-decoration-color:var(--ink)}
+:focus-visible{outline:2px solid var(--pine);outline-offset:3px;border-radius:2px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+.page{max-width:760px;margin:0 auto;padding:72px 24px 40px}
+.back{font-size:14px;color:var(--graphite)}
+.hero{margin:40px 0 8px;padding-bottom:36px;border-bottom:1px solid var(--ink)}
+.eyebrow{display:none}
+h1{font-size:clamp(36px,6.5vw,56px);font-weight:700;letter-spacing:-.04em;line-height:1;max-width:14ch}
+.sub{color:var(--graphite);margin-top:18px;max-width:var(--measure);font-size:17px}
+.meta{display:flex;flex-direction:column;gap:2px;margin-top:20px;font-size:14px;color:var(--graphite)}
+.hint{font-size:14px;color:var(--graphite);margin:28px 0 8px}
+.case{border-bottom:1px solid var(--rule)}
+.case-head{position:relative;display:grid;grid-template-columns:1fr 28px;gap:4px 20px;padding:26px 12px;margin:0 -12px;cursor:pointer;border-radius:6px;transition:background .15s}
+.case-head:hover{background:var(--wash)}
+.case-head>*{grid-column:1}
+.num{display:none}
+.case h2{font-size:24px;font-weight:600;letter-spacing:-.02em;line-height:1.2}
+.role{color:var(--graphite);font-size:15px}
+.sum{font-size:15px;font-weight:500;color:var(--pine);margin-top:4px}
+.chev{grid-column:2!important;grid-row:1/4;align-self:center;font-size:0;width:20px;height:20px;position:relative}
+.chev::before,.chev::after{content:"";position:absolute;left:3px;top:9px;width:14px;height:1.5px;background:var(--ink);transition:transform .2s}
+.chev::after{transform:rotate(90deg)}
+.case.open .chev::after{transform:rotate(0)}
+.body{display:none;gap:32px;padding:8px 0 40px}
+.case.open .body{display:grid}
+.lbl{font-size:14px;font-weight:600;color:var(--graphite);margin-bottom:8px}
+.lbl::first-letter{text-transform:uppercase}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:32px}
+ul{padding-left:1.1em}
+li{margin:6px 0}
+li::marker{color:var(--graphite)}
+.diagram{border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);padding:20px 0;overflow-x:auto}
+.diagram svg{display:block;width:100%;min-width:620px;height:auto}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:20px 24px}
+.stat{border-top:1px solid var(--ink);padding-top:10px}
+.stat b{font-feature-settings:"tnum" 1;display:block;font-size:24px;font-weight:600;letter-spacing:-.02em;color:var(--pine);line-height:1.2}
+.stat small{display:block;font-size:13.5px;color:var(--graphite);line-height:1.4;margin-top:4px}
+.tags{font-size:14px;color:var(--graphite)}
+.tags span+span::before{content:", "}
+.case.plain{border-bottom:0}
+.case.plain .body{display:block;padding-top:40px}
+.case.plain ul{margin-top:4px}
+.note{font-size:14px;color:var(--graphite);margin-top:20px}
+footer{max-width:760px;margin:0 auto;padding:16px 24px 56px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;font-size:14px;color:var(--graphite)}
+@media(max-width:700px){.two{grid-template-columns:1fr}.stats{grid-template-columns:1fr 1fr}.case h2{font-size:21px}}
+</style>
+</head>
+<body>
+<div class="page">
+  <a class="back" href="index.html">Back to profile</a>
+
+  <header class="hero">
+    <p class="eyebrow">HIGHLIGHTS · FIXMYCAREER</p>
+    <h1>Notable work at FixMyCareer</h1>
+    <p class="sub">FixMyCareer is an ed-tech startup with products for educational institutions, HR and recruiting agencies, and enterprise clients across India and the UAE, ranging from Career OS and HR OS to career consultations. As an AI engineer I replaced its manual data and content work with LLM pipelines, a RAG assistant (FIOX) and an autonomous content agent, each with validation and human review. Before that, as an intern, I studied its RIASEC-based career recommendation engine and the company's direction, focusing on research and development. These are highlights, not the full scope of my work there.</p>
+    <div class="meta">
+      <span>AI Intern · Nov 2024 – Feb 2025</span>
+      <span>AI Engineer · Feb 2025 – Dec 2026</span>
+      <span>Perinthalmanna, Kerala · On-site</span>
+    </div>
+  </header>
+  <p class="hint">Select a project to see the details</p>
+
+  <!-- 01 -->
+  <section class="case" id="pipelines">
+    <div class="case-head" role="button" tabindex="0" aria-expanded="false" aria-controls="pipelines-body">
+      <p class="num">01</p>
+      <h2>Schema-driven LLM data pipelines</h2>
+      <p class="role">AI Engineer · six content libraries · live on the platform</p>
+      <p class="sum">80% of data generation automated · 1,770+ live records</p>
+      <span class="chev" aria-hidden="true">&#8964;</span>
+    </div>
+    <div class="body" id="pipelines-body">
+      <div class="two">
+        <div>
+          <p class="lbl">problem</p>
+          <p>About 85% of data work was manual: collecting, cleaning and assembling course, exam, institution, scholarship and career records took about a month with up to six staff. Review was the only part that truly needed people.</p>
+        </div>
+        <div>
+          <p class="lbl">what I built</p>
+          <ul>
+            <li>Pipelines for six libraries: Indian courses, UAE courses, exams, institutions, scholarships and careers</li>
+            <li>JSON Schema data models per library, with generation grounded in web search and company data</li>
+            <li>Per-chunk validation and automatic repair; flagged records go to human review, never straight to publish</li>
+            <li>A career-library fallback: when a searched career isn't in the database, the LLM generates it through the same checks</li>
+          </ul>
+        </div>
+      </div>
+      <div class="diagram">
+        <svg viewBox="0 0 760 150" xmlns="http://www.w3.org/2000/svg" font-family="Schibsted Grotesk,system-ui,sans-serif" font-size="12">
+          <defs><marker id="a1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#1D5C55"/></marker></defs>
+          <g fill="#F2F3EF" stroke="#14161A">
+            <rect x="8" y="45" width="110" height="56" rx="3"/><rect x="146" y="45" width="118" height="56" rx="3"/><rect x="292" y="45" width="118" height="56" rx="3"/>
+            <rect x="438" y="45" width="118" height="56" rx="3"/><rect x="584" y="10" width="164" height="50" rx="3"/><rect x="584" y="90" width="164" height="50" rx="3"/>
+          </g>
+          <g fill="#14161A" text-anchor="middle" font-weight="600">
+            <text x="63" y="70">Sources</text><text x="205" y="70">LLM generation</text><text x="351" y="70">Schema check</text><text x="497" y="70">Auto-repair</text>
+            <text x="666" y="32">Publish (passes)</text><text x="666" y="112">Human review (flagged)</text>
+          </g>
+          <g fill="#5B616B" text-anchor="middle" font-size="10.5">
+            <text x="63" y="87">web + company data</text><text x="205" y="87">grounded, per chunk</text><text x="351" y="87">JSON Schema</text><text x="497" y="87">retry on failure</text>
+            <text x="666" y="48">1,770+ live records</text><text x="666" y="128">only manual step</text>
+          </g>
+          <g stroke="#1D5C55" stroke-width="1.5" fill="none" marker-end="url(#a1)">
+            <path d="M118 73 H144"/><path d="M264 73 H290"/><path d="M410 73 H436"/><path d="M556 66 L582 38"/><path d="M556 80 L582 112"/>
+          </g>
+        </svg>
+      </div>
+      <div>
+        <p class="lbl">results</p>
+        <div class="stats">
+          <div class="stat"><b>80%</b><small>of data generation automated</small></div>
+          <div class="stat"><b>1,770+</b><small>live records serving 3,000+ students</small></div>
+          <div class="stat"><b>&lt; $0.10</b><small>generation cost per record</small></div>
+          <div class="stat"><b>~1 month → 5–6 h</b><small>to generate a full library</small></div>
+        </div>
+      </div>
+      <div class="tags"><span>Python</span><span>Claude API</span><span>JSON Schema</span><span>Pydantic</span><span>Web-search grounding</span><span>Validation &amp; repair loops</span><span>Human-in-the-loop</span></div>
+    </div>
+  </section>
+
+
+  <!-- 02 -->
+  <section class="case" id="rag">
+    <div class="case-head" role="button" tabindex="0" aria-expanded="false" aria-controls="rag-body">
+      <p class="num">02</p>
+      <h2>FIOX: intelligent assistant powered by RAG</h2>
+      <p class="role">FIOX (Future Innovation Opportunity Xplorer) · AI Engineer · career recommendations</p>
+      <p class="sum">Hybrid RAG · 0.94 faithfulness · 0 access-control leaks</p>
+      <span class="chev" aria-hidden="true">&#8964;</span>
+    </div>
+    <div class="body" id="rag-body">
+      <div class="two">
+        <div>
+          <p class="lbl">problem</p>
+          <p>Students needed career recommendations, but the career data was spread across the company's Excel sheets, JSON libraries and PDF documents. Answers had to be accurate and sourced, including exact numbers from spreadsheets, and internal-only company data could never leak into a student's answer.</p>
+        </div>
+        <div>
+          <p class="lbl">what I built</p>
+          <ul>
+            <li>Ingestion and chunking for Excel, JSON and PDF</li>
+            <li>Hybrid search: BM25 plus dense embeddings (sentence-transformers), then cross-encoder reranking</li>
+            <li>Source-grounded answers with citations, and refusals when the answer isn't in the data</li>
+            <li>Access-control filtering and prompt-injection defences, tested with red-team cases</li>
+            <li>An evaluation suite: RAGAS plus a human-validated LLM judge, with drift monitoring after launch</li>
+          </ul>
+        </div>
+      </div>
+      <div class="diagram">
+        <svg viewBox="0 0 760 120" xmlns="http://www.w3.org/2000/svg" font-family="Schibsted Grotesk,system-ui,sans-serif" font-size="12">
+          <defs><marker id="a2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#1D5C55"/></marker></defs>
+          <g fill="#F2F3EF" stroke="#14161A">
+            <rect x="8" y="32" width="120" height="56" rx="3"/><rect x="156" y="32" width="120" height="56" rx="3"/><rect x="304" y="32" width="120" height="56" rx="3"/>
+            <rect x="452" y="32" width="120" height="56" rx="3"/><rect x="600" y="32" width="150" height="56" rx="3"/>
+          </g>
+          <g fill="#14161A" text-anchor="middle" font-weight="600">
+            <text x="68" y="57">Excel · JSON · PDF</text><text x="216" y="57">Chunk + embed</text><text x="364" y="57">Hybrid retrieve</text><text x="512" y="57">Access filter</text><text x="675" y="57">Grounded answer</text>
+          </g>
+          <g fill="#5B616B" text-anchor="middle" font-size="10.5">
+            <text x="68" y="74">ingestion</text><text x="216" y="74">vector store</text><text x="364" y="74">BM25 · dense · rerank</text><text x="512" y="74">internal data filtered</text><text x="675" y="74">citations or refusal</text>
+          </g>
+          <g stroke="#1D5C55" stroke-width="1.5" fill="none" marker-end="url(#a2)">
+            <path d="M128 60 H154"/><path d="M276 60 H302"/><path d="M424 60 H450"/><path d="M572 60 H598"/>
+          </g>
+        </svg>
+      </div>
+      <div>
+        <p class="lbl">evaluation</p>
+        <div class="stats">
+          <div class="stat"><b>0.94</b><small>faithfulness (RAGAS)</small></div>
+          <div class="stat"><b>0.88</b><small>context recall</small></div>
+          <div class="stat"><b>0.87</b><small>answer correctness</small></div>
+          <div class="stat"><b>90%+</b><small>right source in top 5 (MRR 0.75+)</small></div>
+          <div class="stat"><b>95%</b><small>numeric answers from Excel correct</small></div>
+          <div class="stat"><b>0</b><small>access-control leaks; 95%+ red-team pass</small></div>
+          <div class="stat"><b>&lt; 8 s</b><small>p95 latency</small></div>
+          <div class="stat"><b>κ 0.7+</b><small>LLM judge agreement with humans</small></div>
+        </div>
+      </div>
+      <div class="tags"><span>RAG</span><span>Hybrid search (BM25 + dense)</span><span>Cross-encoder reranking</span><span>sentence-transformers</span><span>RAGAS</span><span>LLM-as-judge</span><span>Prompt-injection defences</span></div>
+    </div>
+  </section>
+
+
+  <!-- 03 -->
+  <section class="case" id="news">
+    <div class="case-head" role="button" tabindex="0" aria-expanded="false" aria-controls="news-body">
+      <p class="num">03</p>
+      <h2>LangGraph news &amp; blog agent</h2>
+      <p class="role">AI Engineer · autonomous agent, scoped and owned end to end</p>
+      <p class="sum">99% of the content workflow automated · ~20 articles a week</p>
+      <span class="chev" aria-hidden="true">&#8964;</span>
+    </div>
+    <div class="body" id="news-body">
+      <div class="two">
+        <div>
+          <p class="lbl">problem</p>
+          <p>Students needed timely, trustworthy updates on exams, universities and regulations. Finding, judging, writing, illustrating and posting each story by hand was slow, and the team asked for an automated pipeline, with full freedom on design, aimed at undergraduate aspirants first.</p>
+        </div>
+        <div>
+          <p class="lbl">what I built</p>
+          <ul>
+            <li>A LangGraph agent, powered by Claude, that monitors official exam, university and regulator sources</li>
+            <li>Decides for itself whether each story passes the education-news relevance threshold, and drops the rest</li>
+            <li>Deduplicates topics, categorizes the news type and drafts a source-cited article</li>
+            <li>Generates a header image automatically and posts the article to the Laravel site</li>
+            <li>The only manual step left is human review before it goes live</li>
+          </ul>
+        </div>
+      </div>
+      <div class="diagram">
+        <svg viewBox="0 0 900 150" xmlns="http://www.w3.org/2000/svg" font-family="Schibsted Grotesk,system-ui,sans-serif" font-size="12">
+          <defs><marker id="a3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#1D5C55"/></marker></defs>
+          <g fill="#F2F3EF" stroke="#14161A">
+            <rect x="6" y="45" width="110" height="60" rx="3"/><rect x="136" y="45" width="118" height="60" rx="3"/><rect x="274" y="45" width="110" height="60" rx="3"/>
+            <rect x="404" y="45" width="110" height="60" rx="3"/><rect x="534" y="45" width="110" height="60" rx="3"/><rect x="664" y="45" width="110" height="60" rx="3"/>
+            <rect x="794" y="45" width="100" height="60" rx="3" stroke="#1D5C55"/>
+            <rect x="124" y="122" width="142" height="24" rx="3" stroke="#5B616B" stroke-dasharray="3 3"/>
+          </g>
+          <g fill="#14161A" text-anchor="middle" font-weight="600">
+            <text x="61" y="72">Monitor</text><text x="195" y="72">Relevance gate</text><text x="329" y="72">Categorize</text>
+            <text x="459" y="72">Draft article</text><text x="589" y="72">Header image</text><text x="719" y="72">Post to Laravel</text><text x="844" y="72">Human review</text>
+          </g>
+          <g fill="#5B616B" text-anchor="middle" font-size="10.5">
+            <text x="61" y="89">official sources</text><text x="195" y="89">agent decides</text><text x="329" y="89">dedupe + news type</text>
+            <text x="459" y="89">source-cited</text><text x="589" y="89">auto-generated</text><text x="719" y="89">ready to publish</text><text x="844" y="89">only manual step</text>
+            <text x="195" y="138">below threshold → dropped</text>
+          </g>
+          <text x="450" y="24" fill="#5B616B" text-anchor="middle" font-size="11" >LangGraph agent (Claude): fully automated</text>
+          <path d="M6 32 H774" stroke="#14161A" stroke-dasharray="4 4"/>
+          <g stroke="#1D5C55" stroke-width="1.5" fill="none" marker-end="url(#a3)">
+            <path d="M116 75 H134"/><path d="M254 75 H272"/><path d="M384 75 H402"/><path d="M514 75 H532"/><path d="M644 75 H662"/><path d="M774 75 H792"/><path d="M195 105 V120"/>
+          </g>
+        </svg>
+      </div>
+      <div>
+        <p class="lbl">results</p>
+        <div class="stats">
+          <div class="stat"><b>99%</b><small>of the content workflow automated, from finding a story to a ready-to-publish post</small></div>
+          <div class="stat"><b>~20</b><small>source-cited articles each week</small></div>
+          <div class="stat"><b>1</b><small>manual step left: human review</small></div>
+        </div>
+      </div>
+      <div class="tags"><span>LangGraph</span><span>Claude</span><span>Python</span><span>Relevance scoring</span><span>Classification</span><span>Image generation</span><span>Laravel</span><span>Human review gate</span></div>
+    </div>
+  </section>
+
+
+  <section class="case open plain">
+    <div class="body">
+      <p class="lbl">how I work</p>
+      <ul>
+        <li><b>Assess, understand, decide.</b> I assess the problem and the data first, understand what the business actually needs, then decide on the simplest approach that meets it.</li>
+        <li><b>Evaluate models before choosing.</b> I compare LLMs and prompts on quality, cost and latency before picking a stack, and keep evaluating after launch with RAGAS, an LLM judge and drift monitoring.</li>
+        <li><b>Validate everything.</b> Every LLM output is checked against a schema; failures are repaired automatically or sent to a person.</li>
+        <li><b>Humans keep the final say.</b> Nothing reaches students without passing review.</li>
+        <li><b>Secure by default.</b> Prompt-injection defences, access control and careful secrets handling in every pipeline.</li>
+      </ul>
+      <p class="note">Diagrams are simplified illustrations. No internal data, code or screenshots from FixMyCareer are shown.</p>
+    </div>
+  </section>
+</div>
+
+<footer>
+  <span>© 2026 Ajaas Saheerali</span>
+  <span><a href="index.html">Profile</a> · <a href="mailto:ajaasmk@gmail.com">ajaasmk@gmail.com</a> · <a href="https://github.com/AjaasMk" target="_blank" rel="noopener">GitHub</a> · <a href="https://www.linkedin.com/in/ajaasmk" target="_blank" rel="noopener">LinkedIn</a></span>
+</footer>
+<script>
+(function(){
+  function toggle(c,force){var o=force===undefined?!c.classList.contains('open'):force;c.classList.toggle('open',o);var h=c.querySelector('.case-head');if(h)h.setAttribute('aria-expanded',o)}
+  document.querySelectorAll('.case-head').forEach(function(h){
+    var c=h.parentElement;
+    h.addEventListener('click',function(){toggle(c)});
+    h.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();toggle(c)}});
+  });
+  function fromHash(){var t=location.hash&&document.getElementById(location.hash.slice(1));if(t&&t.classList.contains('case')){toggle(t,true);t.scrollIntoView({block:'start'})}}
+  fromHash();window.addEventListener('hashchange',fromHash);
+})();
+</script>
+</body>
+</html>
